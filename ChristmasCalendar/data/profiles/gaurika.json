@@ -1,0 +1,239 @@
+{
+  "days": {
+    "1": {
+      "emoji": "🧱",
+      "type": "Challenge",
+      "title": "Brick Tree",
+      "text": "Build the **tallest Christmas tree** you can from bricks. It must stand on its own for 10 seconds!"
+    },
+    "2": {
+      "emoji": "🤣",
+      "type": "Joke",
+      "title": "Joke of the Day",
+      "text": [
+        "What do you get if you cross a snowman and a vampire?",
+        "",
+        "||Frostbite!||"
+      ]
+    },
+    "3": {
+      "emoji": "🕵️",
+      "type": "Secret Code",
+      "title": "Crack the Code",
+      "text": [
+        "A = 1, B = 2, C = 3 ...",
+        "",
+        "Decode tonight's treat:",
+        "",
+        "`8-15-20  3-15-3-15-1`",
+        "",
+        "||HOT COCOA||"
+      ]
+    },
+    "4": {
+      "emoji": "✉️",
+      "type": "Mission",
+      "title": "Interview Santa",
+      "text": [
+        "Write Santa a letter with:",
+        "",
+        "- Your **top wish**",
+        "- **3 questions** you always wanted to ask him",
+        "- A drawing of his sleigh with one new invention"
+      ]
+    },
+    "5": {
+      "emoji": "🧪",
+      "type": "Science",
+      "title": "Ice Experiment",
+      "text": [
+        "Take two ice cubes.",
+        "",
+        "1. Put **salt** on one",
+        "2. Leave the other alone",
+        "3. Which melts faster? Guess first!",
+        "",
+        "||The salty one. Salt lowers the freezing point of water.||"
+      ]
+    },
+    "6": {
+      "emoji": "👢",
+      "type": "Surprise",
+      "title": "Boot Check!",
+      "text": "It is **St. Nicholas Day**. Something might be waiting in your boots..."
+    },
+    "7": {
+      "emoji": "🎯",
+      "type": "Game",
+      "title": "Snowball Toss",
+      "text": [
+        "Roll up socks as snowballs. Put a bucket 3 big steps away.",
+        "",
+        "**10 throws.** How many land inside?",
+        "",
+        "- 0-3: Snow rookie",
+        "- 4-7: Snow ninja",
+        "- 8-10: Snow legend"
+      ]
+    },
+    "8": {
+      "emoji": "🥷",
+      "type": "Kindness",
+      "title": "Secret Helper",
+      "text": "Do **one helpful thing** today without anyone noticing. A true Christmas ninja leaves no trace."
+    },
+    "9": {
+      "emoji": "❓",
+      "type": "Riddle",
+      "title": "Riddle Me This",
+      "text": [
+        "What falls all winter but never gets hurt?",
+        "",
+        "||Snow!||"
+      ]
+    },
+    "10": {
+      "emoji": "✈️",
+      "type": "Challenge",
+      "title": "Sleigh Test Flight",
+      "text": "Fold a **paper plane sleigh**. Three test flights. Longest one counts. Can you beat a grown-up?"
+    },
+    "11": {
+      "emoji": "🗺️",
+      "type": "Treat Hunt",
+      "title": "Treasure Clue",
+      "text": [
+        "> I have pages but I am not a tree.",
+        "> Find the **biggest one** on the shelf and look behind me."
+      ]
+    },
+    "12": {
+      "emoji": "🎨",
+      "type": "Craft",
+      "title": "Ugly Jumper Designer",
+      "text": "Design the **ugliest Christmas jumper** ever on paper. Extra points for flashing lights and a reindeer with sunglasses."
+    },
+    "13": {
+      "emoji": "🏃",
+      "type": "Challenge",
+      "title": "Elf Workout",
+      "text": [
+        "Elf training time:",
+        "",
+        "1. **10** star jumps",
+        "2. **5** reindeer hops",
+        "3. **20 seconds** frozen like a snowman",
+        "4. One victory dance"
+      ]
+    },
+    "14": {
+      "emoji": "🤣",
+      "type": "Joke",
+      "title": "Joke of the Day",
+      "text": [
+        "What do elves learn at school?",
+        "",
+        "||The elf-abet!||"
+      ]
+    },
+    "15": {
+      "emoji": "📖",
+      "type": "Family",
+      "title": "Story Reader",
+      "text": "Tonight **you** read the bedtime story out loud. Funny voices required."
+    },
+    "16": {
+      "emoji": "🎲",
+      "type": "Family",
+      "title": "Game Night",
+      "text": "You choose the **board game** tonight. Winner picks dessert."
+    },
+    "17": {
+      "emoji": "❄️",
+      "type": "Craft",
+      "title": "Snowflake Engineer",
+      "text": [
+        "Real snowflakes have **6 points**.",
+        "",
+        "Fold and cut a paper snowflake with exactly six. Harder than it sounds!"
+      ]
+    },
+    "18": {
+      "emoji": "🎬",
+      "type": "Family",
+      "title": "Movie Night",
+      "text": [
+        "Christmas movie tonight.",
+        "",
+        "- You are **snack boss**",
+        "- You choose the seats"
+      ]
+    },
+    "19": {
+      "emoji": "❓",
+      "type": "Riddle",
+      "title": "Riddle Me This",
+      "text": [
+        "I have needles but I cannot sew.",
+        "I wear a star but I am not in the sky.",
+        "",
+        "||A Christmas tree!||"
+      ]
+    },
+    "20": {
+      "emoji": "🎟️",
+      "type": "Kindness",
+      "title": "Voucher Maker",
+      "text": [
+        "Make **3 gift vouchers** for the family. Ideas:",
+        "",
+        "- One free hug",
+        "- I set the table",
+        "- Breakfast in bed"
+      ]
+    },
+    "21": {
+      "emoji": "🔭",
+      "type": "Family",
+      "title": "Longest Night",
+      "text": "Tonight is the **winter solstice**, the longest night of the year. Torch walk! How many stars can you count?"
+    },
+    "22": {
+      "emoji": "👨‍🍳",
+      "type": "Mission",
+      "title": "Head Chef",
+      "text": "Baking day and **you are head chef**. You crack the eggs, you give the orders."
+    },
+    "23": {
+      "emoji": "🎁",
+      "type": "Kindness",
+      "title": "Pass It On",
+      "text": "Pick **one toy or book** you no longer use. We give it to a child who will love it."
+    },
+    "24": {
+      "emoji": "🔔",
+      "type": "Family",
+      "title": "Christmas Eve",
+      "text": [
+        "Final checks:",
+        "",
+        "- **Cookies and milk** out for Santa",
+        "- Carrot for the reindeer",
+        "- Landing zone clear (tidy room!)",
+        "- Early to bed"
+      ]
+    },
+    "25": {
+      "emoji": "🎅",
+      "type": "Hooray",
+      "title": "Merry Christmas!",
+      "text": [
+        "# Mission complete, Gaurika!",
+        "",
+        "All **25 doors** opened. Go check under the tree! 🎁",
+        "",
+        "*We are so proud of you.*"
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas Countdown</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <h1><span class="bounce">🎄</span> <span id="app-title">Christmas Countdown</span></h1>
+    <div class="topbar-actions">
+      <button id="profile-btn" class="chip" title="Switch profile"></button>
+      <button id="sound-btn" class="icon-btn" title="Sound on/off">🔊</button>
+      <button id="admin-btn" class="icon-btn" title="Grown-ups">⚙️</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="status" class="status" aria-live="polite"></section>
+    <section id="grid" class="doors" aria-label="Calendar doors"></section>
+  </main>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" class="toast" role="status"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+{
+  "days": {
+    "1": {
+      "emoji": "🎄",
+      "type": "Mission",
+      "title": "Decorate Day!",
+      "text": [
+        "Hang **3 ornaments** on the tree.",
+        "",
+        "Pick your favourite one and give it a *funny name*!"
+      ]
+    },
+    "2": {
+      "emoji": "🤣",
+      "type": "Joke",
+      "title": "Giggle Time",
+      "text": [
+        "What do snowmen eat for breakfast?",
+        "",
+        "||Frosted flakes!||"
+      ]
+    },
+    "3": {
+      "emoji": "🕵️",
+      "type": "Treat Hunt",
+      "title": "Secret Treat",
+      "text": [
+        "A little treat is hiding...",
+        "",
+        "> Look where the **spoons** go to sleep!"
+      ]
+    },
+    "4": {
+      "emoji": "✉️",
+      "type": "Mission",
+      "title": "Letter to Santa",
+      "text": [
+        "Draw or write a letter to Santa. Tell him:",
+        "",
+        "- One thing you **wish** for",
+        "- One thing that made you **happy** this year",
+        "- One thing you want to **give** someone"
+      ]
+    },
+    "5": {
+      "emoji": "⛄",
+      "type": "Craft",
+      "title": "Paper Snowman",
+      "text": [
+        "Make a snowman from paper circles.",
+        "",
+        "1. Cut 3 circles",
+        "2. Glue them together",
+        "3. Draw a carrot nose and a **big smile**"
+      ]
+    },
+    "6": {
+      "emoji": "👢",
+      "type": "Surprise",
+      "title": "Boot Check!",
+      "text": [
+        "It is **St. Nicholas Day**!",
+        "",
+        "Quick, go and look inside your boots!"
+      ]
+    },
+    "7": {
+      "emoji": "🎵",
+      "type": "Mission",
+      "title": "Sing-Along",
+      "text": [
+        "Sing *Jingle Bells* three ways:",
+        "",
+        "- As **LOUD** as a lion 🦁",
+        "- As quiet as a mouse 🐭",
+        "- As slow as a snail 🐌"
+      ]
+    },
+    "8": {
+      "emoji": "🤗",
+      "type": "Kindness",
+      "title": "Hug Delivery",
+      "text": "Give **3 big hugs** today. Who will get them?"
+    },
+    "9": {
+      "emoji": "❓",
+      "type": "Riddle",
+      "title": "Who Am I?",
+      "text": [
+        "I have a carrot nose.",
+        "I wear a hat and scarf.",
+        "I melt in the sun.",
+        "",
+        "||A snowman!||"
+      ]
+    },
+    "10": {
+      "emoji": "☕",
+      "type": "Treat",
+      "title": "Hot Chocolate Night",
+      "text": [
+        "Tonight we make **hot chocolate**!",
+        "",
+        "You choose the topping: marshmallows, cream or sprinkles?"
+      ]
+    },
+    "11": {
+      "emoji": "🛏️",
+      "type": "Treat Hunt",
+      "title": "Sleepy Surprise",
+      "text": [
+        "Something is hiding where you dream...",
+        "",
+        "> Peek under your **pillow**!"
+      ]
+    },
+    "12": {
+      "emoji": "🦌",
+      "type": "Craft",
+      "title": "Draw a Reindeer",
+      "text": "Draw Santa's reindeer. Do not forget **Rudolph's red nose**! What will you name yours?"
+    },
+    "13": {
+      "emoji": "💃",
+      "type": "Game",
+      "title": "Freeze Dance",
+      "text": [
+        "Put on Christmas music and **dance**!",
+        "",
+        "When the music stops... *FREEZE* like an ice statue!"
+      ]
+    },
+    "14": {
+      "emoji": "🤣",
+      "type": "Joke",
+      "title": "Giggle Time",
+      "text": [
+        "What do you call an elf who sings?",
+        "",
+        "||A wrapper!||"
+      ]
+    },
+    "15": {
+      "emoji": "📖",
+      "type": "Family",
+      "title": "Blanket Story",
+      "text": "Pick a Christmas book. We read it together **under a blanket** with a torch!"
+    },
+    "16": {
+      "emoji": "🐦",
+      "type": "Kindness",
+      "title": "Bird Buffet",
+      "text": "Birds get hungry in winter. Put some **seeds** outside and watch who comes to eat."
+    },
+    "17": {
+      "emoji": "⭐",
+      "type": "Craft",
+      "title": "Window Star",
+      "text": "Make a **paper star** and stick it on your window so Santa can find your house."
+    },
+    "18": {
+      "emoji": "🎬",
+      "type": "Family",
+      "title": "Movie Night",
+      "text": [
+        "Christmas movie tonight!",
+        "",
+        "- You pick the **movie**",
+        "- You pick the **snack**"
+      ]
+    },
+    "19": {
+      "emoji": "❓",
+      "type": "Riddle",
+      "title": "Who Am I?",
+      "text": [
+        "I am tall and green.",
+        "I wear lights and a star.",
+        "Presents sleep under me.",
+        "",
+        "||A Christmas tree!||"
+      ]
+    },
+    "20": {
+      "emoji": "💌",
+      "type": "Kindness",
+      "title": "Card Maker",
+      "text": "Make a **Christmas card** for someone you love. Lots of glitter allowed!"
+    },
+    "21": {
+      "emoji": "🔦",
+      "type": "Family",
+      "title": "Light Walk",
+      "text": "Tonight is the **longest night** of the year. We go for a walk and count all the Christmas lights!"
+    },
+    "22": {
+      "emoji": "🍪",
+      "type": "Mission",
+      "title": "Cookie Factory",
+      "text": [
+        "Baking day!",
+        "",
+        "1. Roll the dough",
+        "2. Cut out shapes",
+        "3. Decorate (and taste **one**!)"
+      ]
+    },
+    "23": {
+      "emoji": "🥕",
+      "type": "Mission",
+      "title": "Reindeer Snack",
+      "text": "The reindeer will be hungry. Pick the **best carrot** in the kitchen and put it on a plate for them."
+    },
+    "24": {
+      "emoji": "🔔",
+      "type": "Family",
+      "title": "Christmas Eve",
+      "text": [
+        "Almost there!",
+        "",
+        "- Put out **cookies and milk** for Santa",
+        "- Put on your cosiest pyjamas",
+        "- Go to sleep early... he only comes when you sleep!"
+      ]
+    },
+    "25": {
+      "emoji": "🎅",
+      "type": "Hooray",
+      "title": "Merry Christmas!",
+      "text": [
+        "# You did it, Bhavya!",
+        "",
+        "You opened **every door**. Now run and look under the tree! 🎁",
+        "",
+        "*We love you to the North Pole and back.*"
+      ]
+    }
+  }
+}

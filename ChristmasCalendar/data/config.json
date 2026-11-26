@@ -1,0 +1,9 @@
+{
+  "title": "Christmas Countdown",
+  "catchUp": true,
+  "previewMode": true,
+  "profiles": [
+    { "id": "gaurika", "name": "Gaurika", "avatar": "🦄", "color": "#ff4d9d" },
+    { "id": "bhavya", "name": "Bhavya", "avatar": "🦖", "color": "#2a9d8f" }
+  ]
+}
