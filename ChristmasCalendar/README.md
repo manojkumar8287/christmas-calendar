@@ -36,7 +36,7 @@ data/profiles/bhavya.json     texts for Bhavya
 2. Push this folder:
 
    ```bash
-   cd /Users/manoj.kumar/Work/Study/Experiments/ChristmasCalendar
+   cd /Users/test.kumar/Work/Study/Experiments/ChristmasCalendar
    git init -b main
    git add .
    git commit -m "Christmas calendar"
@@ -85,7 +85,7 @@ You can also switch dates inside the app: ⚙️ → solve the sum → **Preview
 ### Test on your Mac without deploying
 
 ```bash
-cd /Users/manoj.kumar/Work/Study/Experiments/ChristmasCalendar
+cd /Users/test.kumar/Work/Study/Experiments/ChristmasCalendar
 python3 -m http.server 8000
 ```
 
