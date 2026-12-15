@@ -95,7 +95,7 @@
       "emoji": "🎲",
       "type": "Family",
       "title": "Game Master",
-      "text": "Choose tonight's family game."
+      "text": "Choose tonight's family game with your sister."
     },
     "17": {
       "emoji": "🍫",
@@ -107,13 +107,13 @@
       "emoji": "🎮",
       "type": "Challenge",
       "title": "Parent vs Kid",
-      "text": "Challenge a parent to a video game match."
+      "text": "Challenge a parent to a video game match (One game)."
     },
     "19": {
       "emoji": "🍽️",
-      "type": "Home Hero",
-      "title": "Table Helper",
-      "text": "Help set the dinner table."
+      "type": "Travel Hero",
+      "title": "Travel Helper",
+      "text": "Be nice and help in travel."
     },
     "20": {
       "emoji": "❤️",
@@ -122,10 +122,10 @@
       "text": "Do one kind thing without telling anyone."
     },
     "21": {
-      "emoji": "👬",
-      "type": "Friend Time",
-      "title": "Friend Adventure",
-      "text": "Spend time playing with a friend."
+     "emoji": "🍽️",
+      "type": "Home Hero",
+      "title": "Table Helper",
+      "text": "Help set the dinner table."
     },
     "22": {
       "emoji": "👨‍🍳",
@@ -149,7 +149,7 @@
       "emoji": "🎅",
       "type": "Hooray",
       "title": "Merry Christmas",
-      "text": "You completed all 25 missions. Time to check under the tree!"
+      "text": "You completed all 25 missions. Enjoy the day!"
     }
   }
 }
