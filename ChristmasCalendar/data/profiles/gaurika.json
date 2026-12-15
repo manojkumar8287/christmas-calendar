@@ -91,17 +91,17 @@
       "title": "Travel Elf",
       "text": "Help pack your Christmas travel bag for Trip to Estonia."
     },
-    "16": {
+     "16": {
+      "emoji": "❤️",
+      "type": "Surprise",
+      "title": "Elf has something for you",
+      "text": "Find something near ELf (remember to share it with your sister)."
+    },
+    "17": {
       "emoji": "🎲",
       "type": "Family",
       "title": "Game Master",
       "text": "Choose tonight's family game with your sister."
-    },
-    "17": {
-      "emoji": "🍫",
-      "type": "Treat",
-      "title": "Chocolate Time",
-      "text": "Enjoy one small chocolate treat."
     },
     "18": {
       "emoji": "🎮",
