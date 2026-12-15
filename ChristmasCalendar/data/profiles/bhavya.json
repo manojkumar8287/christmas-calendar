@@ -92,16 +92,16 @@
       "text": "Choose and pack a few important travel items for Trip to Estonia."
     },
     "16": {
+      "emoji": "❤️",
+      "type": "Surprise",
+      "title": "Elf has something for you",
+      "text": "Find something near ELf (remember to share it with your sister)."
+    },
+    "17": {
       "emoji": "🃏",
       "type": "Family",
       "title": "Card Game Captain",
       "text": "Pick the card or board game for tonight (with your sister.)."
-    },
-    "17": {
-      "emoji": "🍬",
-      "type": "Treat",
-      "title": "Sweet Surprise",
-      "text": "Enjoy one small sweet treat."
     },
     "18": {
       "emoji": "🎮",
