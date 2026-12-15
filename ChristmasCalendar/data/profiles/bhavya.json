@@ -95,7 +95,7 @@
       "emoji": "🃏",
       "type": "Family",
       "title": "Card Game Captain",
-      "text": "Pick the card or board game for tonight."
+      "text": "Pick the card or board game for tonight (with your sister.)."
     },
     "17": {
       "emoji": "🍬",
@@ -107,13 +107,13 @@
       "emoji": "🎮",
       "type": "Challenge",
       "title": "Beat a Grown-Up",
-      "text": "Challenge a grown-up to your favorite game."
+      "text": "Challenge a grown-up to your favorite game  (One game)."
     },
     "19": {
-      "emoji": "🥄",
-      "type": "Home Hero",
-      "title": "Kitchen Helper",
-      "text": "Help prepare the table or clear it afterward."
+      "emoji": "❤️",
+       "type": "Travel Hero",
+      "title": "Travel Helper",
+      "text": "Be nice and help in travel."
     },
     "20": {
       "emoji": "💝",
@@ -122,10 +122,10 @@
       "text": "Do something nice for someone without being asked."
     },
     "21": {
-      "emoji": "👫",
-      "type": "Friend Time",
-      "title": "Buddy Day",
-      "text": "Spend time with a friend and make a fun memory."
+      "emoji": "🥄",
+      "type": "Home Hero",
+      "title": "Kitchen Helper",
+      "text": "Help prepare the table or clear it afterward."
     },
     "22": {
       "emoji": "🧁",
@@ -143,7 +143,7 @@
       "emoji": "✨",
       "type": "Christmas Eve",
       "title": "Santa Prep",
-      "text": "Help get everything ready for Santa's visit."
+       "text": "Cookies ready, room tidy, pajamas on, early bed!"
     },
     "25": {
       "emoji": "🎄",
